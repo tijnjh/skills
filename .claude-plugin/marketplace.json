@@ -1,0 +1,11 @@
+{
+  "name": "tijnjh",
+  "owner": { "name": "tijnjh" },
+  "plugins": [
+    {
+      "name": "my-tools",
+      "source": "./plugins/my-tools",
+      "description": "Personal Claude Code skills"
+    }
+  ]
+}
