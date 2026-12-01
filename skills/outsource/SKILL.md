@@ -1,9 +1,9 @@
 ---
-name: deabstract
-description: Find hand-rolled abstractions and long or ugly implementations in a JS/TS project or diff, and propose replacing them with well-maintained npm packages (or built-in platform APIs) to cut lines of code. A dry run that only reports, with verified package stats and estimated lines saved. Use when the user asks to reduce LOC, slim down, deabstract, find reinventions, or replace custom code with libraries.
+name: outsource
+description: Find hand-rolled abstractions and long or ugly implementations in a JS/TS project or diff, and propose replacing them with well-maintained npm packages (or built-in platform APIs) to cut lines of code. A dry run that only reports, with verified package stats and estimated lines saved. Use when the user asks to reduce LOC, slim down, outsource or deabstract code, find reinventions, or replace custom code with libraries.
 ---
 
-# Deabstract: replace hand-rolled code with packages
+# Outsource: replace hand-rolled code with packages
 
 Find code that reinvents something a solid npm package (or the platform) already does, and propose swapping it in to reduce lines of code. **Dry run: report only.** Don't install packages, edit files or commit until the user approves.
 
