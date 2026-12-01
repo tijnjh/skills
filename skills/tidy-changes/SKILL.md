@@ -47,10 +47,12 @@ Remove every comment that only says what the code already shows: comments that n
 
 That should be a small minority.
 
-Rewrite every comment you keep so that it is:
-- all lowercase, except identifiers, acronyms and proper nouns, which keep their exact spelling
-- minimal and concise, a few words if possible
-- without a trailing period
+Rewrite every comment you keep with the **`stylize-prose`** skill. Load it and apply all three of its passes (concise, ASD-STE100, mechanical style) to the comment text only. Keep each comment as short as possible, a few words if you can. Identifiers and code inside a comment keep their exact spelling.
+
+If `stylize-prose` isn't installed, apply these rules yourself:
+- all lowercase, except abbreviations and identifiers
+- minimal and concise, in simple active sentences
+- no trailing period and no apostrophes (dont, cant)
 
 ```ts
 // Before
