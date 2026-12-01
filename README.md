@@ -17,3 +17,4 @@ npx skills add tijnjh/skills -g             # global, for all projects
 - **outsource**: finds hand-rolled or bloated code and proposes replacing it with vetted npm packages or built-in APIs to cut LOC (dry run).
 - **split-commits**: proposes splitting the current changes into focused commits (down to hunks), then asks permission to commit and push.
 - **verify-changes**: proves each substantial change works by running it (temp tests, Playwright/browser, API requests, scripts) and reports anything it could not verify.
+- **deabstract**: simplifies the whole project by removing code: unused code, pass-through wrappers, premature abstractions and over-defensive edge-case handling.
