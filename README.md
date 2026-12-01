@@ -1,15 +1,14 @@
 # skills
 
-My Claude Code skills.
+Agent skills for Claude Code, Codex, Cursor and any agent that supports the [Agent Skills](https://agentskills.io) format.
 
 ## Install
 
+```sh
+npx skills add tijnjh/skills                # pick from the list
+npx skills add tijnjh/skills@mr-triage      # one skill
+npx skills add tijnjh/skills -g             # global, for all projects
 ```
-/plugin marketplace add tijnjh/skills
-/plugin install my-tools@tijnjh
-```
-
-Update later with `/plugin marketplace update tijnjh`.
 
 ## Skills
 
