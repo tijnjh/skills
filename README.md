@@ -10,6 +10,13 @@ npx skills add tijnjh/skills@mr-triage      # one skill
 npx skills add tijnjh/skills -g             # global, for all projects
 ```
 
+in claude code, install the skills as a plugin to get the `tijn:` namespace (for example `/tijn:mr-triage`):
+
+```
+/plugin marketplace add tijnjh/skills
+/plugin install tijn@tijnjh
+```
+
 ## skills
 
 - **mr-triage**: sorts the unresolved threads of a gitlab MR into ⁉️ invalid, ✨ trivial and 🤮 regurgitate. proposes one commit for each trivial fix. changes nothing

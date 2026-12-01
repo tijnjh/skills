@@ -1,0 +1,14 @@
+{
+  "name": "tijnjh",
+  "owner": {
+    "name": "tijnjh"
+  },
+  "description": "tijn's agent skills, namespaced as tijn:<skill>",
+  "plugins": [
+    {
+      "name": "tijn",
+      "source": "./",
+      "description": "tijn's agent skills"
+    }
+  ]
+}
