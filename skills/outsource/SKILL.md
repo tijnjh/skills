@@ -1,6 +1,6 @@
 ---
 name: outsource
-description: Find hand-rolled abstractions and long or ugly implementations in a JS/TS project or diff, and propose replacing them with well-maintained npm packages (or built-in platform APIs) to cut lines of code. A dry run that only reports, with verified package stats and estimated lines saved. Use when the user asks to reduce LOC, slim down, outsource or deabstract code, find reinventions, or replace custom code with libraries.
+description: Find hand-rolled abstractions and long or ugly implementations in a JS/TS project or diff, and propose replacing them with well-maintained npm packages (or built-in platform APIs) to cut lines of code. A dry run that only reports, with verified package stats and estimated lines saved. Use when the user asks to replace custom code with npm packages, outsource code, find reinventions or libraries.
 ---
 
 # Outsource: replace hand-rolled code with packages
