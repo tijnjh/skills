@@ -1,9 +1,9 @@
 ---
-name: stylise-prose
-description: Rewrite prose in the user's house style. Makes it concise by cutting the obvious, converts it to ASD-STE100 Simplified Technical English, then applies the mechanical rules — all lowercase except abbreviations, no trailing periods, and no apostrophes (dont, cant). Use when the user asks to stylise, restyle or rewrite text, docs, READMEs, comments, commit messages or UI copy in their style, or mentions STE or simplified technical english.
+name: stylize-prose
+description: Rewrite prose in the user's house style. Makes it concise by cutting the obvious, converts it to ASD-STE100 Simplified Technical English, then applies the mechanical rules — all lowercase except abbreviations, no trailing periods, and no apostrophes (dont, cant). Use when the user asks to stylize, stylise, restyle or rewrite text, docs, READMEs, comments, commit messages or UI copy in their style, or mentions STE or simplified technical english.
 ---
 
-# Stylise prose
+# Stylize prose
 
 Rewrite text in three passes, in this order. Each pass works on the output of the one before.
 
