@@ -14,3 +14,4 @@ npx skills add tijnjh/skills -g             # global, for all projects
 
 - **mr-triage**: dry-run triage of unresolved GitLab MR threads into ⁉️ INVALID / ✨ TRIVIAL / 🤮 REGURGITATE, proposing one commit per trivial fix.
 - **tidy-changes**: tidies the current unstaged changes: adds breathing room between blocks and strips comments that only restate the code (kept ones become lowercase, short, no period).
+- **deabstract**: finds hand-rolled or bloated code and proposes replacing it with vetted npm packages or built-in APIs to cut LOC (dry run).
